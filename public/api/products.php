@@ -115,7 +115,7 @@ switch ($method) {
         $stmt = $pdo->prepare('DELETE FROM products WHERE id = ?');
         $stmt->execute([$id]);
 
-        if ($stmt->rowCount() === 0) {
+        if ($stmt->rowCount() === 0) { 
             sendJson(404, $notFound);
             break;
         }
